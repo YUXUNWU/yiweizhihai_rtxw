@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#a83c32">
+  <meta name="description" content="中医人体穴位与常见病按摩/艾灸疗法可视化学习：经络图、穴位定位、配穴方案，免登录免费">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <title>经络穴位 · 可视化学习</title>
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark">穴</span>
+        <div><h1>经络穴位</h1><p>按摩 · 艾灸 · 可视化学习</p></div>
+      </div>
+      <button class="mini primary" id="btn-qr">扫码分享</button>
+    </header>
+
+    <section class="statbar" id="statbar">加载中…</section>
+
+    <div class="toolbar">
+      <div class="search-row">
+        <input id="search-input" type="search" autocomplete="off" placeholder="搜穴位 / 拼音 / 编码 / 主治…">
+        <button class="mini" id="btn-clear-search">清除</button>
+      </div>
+      <div class="chips" id="meridian-chips"></div>
+      <nav class="tabs">
+        <button data-tab="body" class="active">人体图</button>
+        <button data-tab="conditions">常见病</button>
+        <button data-tab="quiz">测一测</button>
+        <button data-tab="fav">收藏</button>
+      </nav>
+    </div>
+
+    <main>
+      <!-- 人体图 -->
+      <section class="tab" id="tab-body">
+        <div class="body-head">
+          <div class="seg" id="view-switch">
+            <button data-view="front" class="active">正面</button>
+            <button data-view="back">背面</button>
+          </div>
+          <div class="zoom">
+            <button class="mini" id="zoom-out">−</button><span id="zoom-label">100%</span><button class="mini" id="zoom-in">+</button>
+          </div>
+          <span class="point-count" id="point-count"></span>
+        </div>
+        <div id="body-wrap"><div id="body-inner"></div></div>
+        <p class="hint" id="body-hint">点按穴位圆点，查看定位、主治与按摩 / 艾灸方案</p>
+        <div id="search-results" hidden></div>
+      </section>
+
+      <!-- 常见病 -->
+      <section class="tab" id="tab-conditions" hidden>
+        <div class="section-title"><h2>常见病症疗法</h2><p>16 组常见不适的自我保健配穴与操作要点</p></div>
+        <div id="condition-list"></div>
+      </section>
+
+      <!-- 测一测 -->
+      <section class="tab" id="tab-quiz" hidden>
+        <div class="section-title"><h2>穴位定位挑战</h2><p>读定位与主治，猜是哪个穴位（5 题）</p></div>
+        <div class="quiz-meta" id="quiz-meta">最好成绩：—</div>
+        <div id="quiz-box"></div>
+      </section>
+
+      <!-- 收藏 -->
+      <section class="tab" id="tab-fav" hidden>
+        <div class="section-title"><h2>我的收藏</h2><p>免登录，收藏保存在本机并同步到云端</p></div>
+        <div id="fav-list"></div>
+      </section>
+    </main>
+
+    <div class="disclaimer-bar" id="disclaimer-bar">⚠ 仅供中医科普学习参考，不构成诊疗建议 <button id="btn-disclaimer">查看声明</button></div>
+    <footer>Cloudflare Workers · D1 · 静态资源边缘托管 · 免费无登录</footer>
+  </div>
+
+  <!-- 知识详情底部抽屉 -->
+  <div class="sheet-mask" id="sheet-mask" hidden></div>
+  <div class="sheet" id="detail-sheet" hidden>
+    <div class="sheet-handle"></div>
+    <button class="sheet-close" id="btn-sheet-close">✕</button>
+    <div id="sheet-content"></div>
+  </div>
+
+  <!-- 扫码分享 -->
+  <div class="modal" id="qr-modal" hidden>
+    <div class="modal-card">
+      <h2>扫码进入 / 分享</h2>
+      <p id="qr-desc">手机相机或微信扫一扫，点开即进入可视化学习界面</p>
+      <div class="qr-box" id="qr-box"></div>
+      <div class="invite-link" id="invite-link"></div>
+      <div class="modal-actions">
+        <button class="primary" id="btn-copy">复制链接</button>
+        <button id="btn-qr-close">关闭</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 免责声明 -->
+  <div class="modal" id="disclaimer-modal" hidden>
+    <div class="modal-card">
+      <h2>学习声明</h2>
+      <p class="disclaimer-text" id="disclaimer-text"></p>
+      <div class="modal-actions"><button class="primary" id="btn-disclaimer-close">我了解了</button></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
+  <script src="/app.js"></script>
+</body>
+</html>

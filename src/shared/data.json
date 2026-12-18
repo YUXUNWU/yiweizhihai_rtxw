@@ -1,0 +1,2414 @@
+{
+ "meta": {
+  "title": "经络穴位 · 可视化学习",
+  "version": "1.0.0",
+  "disclaimer": "本工程内容为中医科普学习资料，仅供知识学习与自我保健参考，不构成诊断、治疗或用药建议。穴位坐标为人体示意图标注，非精确解剖定位；取穴请以文字定位描述及专业医师指导为准。出现急症、持续或加重症状请及时就医。孕妇、实热/阴虚发热、皮肤破损、感觉减退人群施灸与按摩前须咨询专业医师。",
+  "source_note": "穴位定位与主治参照通用中医针灸教材与公开科普资料整理；艾灸适用范围、禁忌与操作要点参照《艾灸疗法》科普条目及国家中医药管理局发布的中医治未病保健指引整理。"
+ },
+ "meridians": [
+  {
+   "id": "lung",
+   "name": "手太阴肺经",
+   "short": "肺经",
+   "color": "#4e9a8e",
+   "yin_yang": "阴",
+   "element": "金",
+   "description": "主肺系疾病与体表防御，循行于上肢内侧前缘",
+   "flow": "起于中焦，下络大肠，上行属肺，沿上肢内侧前缘至拇指"
+  },
+  {
+   "id": "li",
+   "name": "手阳明大肠经",
+   "short": "大肠经",
+   "color": "#d98b3a",
+   "yin_yang": "阳",
+   "element": "金",
+   "description": "主头面、五官、肠腑与发热类病证",
+   "flow": "起于食指端，沿上肢外侧前缘上行，经肩颈入缺盆，络肺属大肠"
+  },
+  {
+   "id": "st",
+   "name": "足阳明胃经",
+   "short": "胃经",
+   "color": "#c96a4b",
+   "yin_yang": "阳",
+   "element": "土",
+   "description": "主脾胃运化、气血生化，循行于身前与下肢外侧前缘",
+   "flow": "起于鼻旁，下行经胸腹前正中线旁开2寸，沿下肢外侧前缘至第2趾"
+  },
+  {
+   "id": "sp",
+   "name": "足太阴脾经",
+   "short": "脾经",
+   "color": "#e0b050",
+   "yin_yang": "阴",
+   "element": "土",
+   "description": "主运化水湿、统血，为后天之本",
+   "flow": "起于大趾端，沿下肢内侧前缘上行，入腹属脾络胃"
+  },
+  {
+   "id": "ht",
+   "name": "手少阴心经",
+   "short": "心经",
+   "color": "#d4576b",
+   "yin_yang": "阴",
+   "element": "火",
+   "description": "主心神与血脉，循行于上肢内侧后缘",
+   "flow": "起于心中，出属心系，沿上肢内侧后缘至小指"
+  },
+  {
+   "id": "si",
+   "name": "手太阳小肠经",
+   "short": "小肠经",
+   "color": "#8e6ec8",
+   "yin_yang": "阳",
+   "element": "火",
+   "description": "主头项、耳目与肩臂后侧病证",
+   "flow": "起于小指端，沿上肢外侧后缘上行，绕肩胛入缺盆，络心属小肠"
+  },
+  {
+   "id": "bl",
+   "name": "足太阳膀胱经",
+   "short": "膀胱经",
+   "color": "#3d7fc4",
+   "yin_yang": "阳",
+   "element": "水",
+   "description": "主表证、腰背与脏腑背俞穴，循行最长、穴位最多",
+   "flow": "起于目内眦，上额交巅，下行项背与腰骶，沿下肢后侧至小趾"
+  },
+  {
+   "id": "ki",
+   "name": "足少阴肾经",
+   "short": "肾经",
+   "color": "#2f9e8f",
+   "yin_yang": "阴",
+   "element": "水",
+   "description": "主先天之本、藏精纳气，循行于下肢内侧后缘",
+   "flow": "起于足底涌泉，沿下肢内侧后缘上行，入腹属肾络膀胱"
+  },
+  {
+   "id": "pc",
+   "name": "手厥阴心包经",
+   "short": "心包经",
+   "color": "#b45c9c",
+   "yin_yang": "阴",
+   "element": "相火",
+   "description": "主心胸、神志与胃腑气机，护心之包络",
+   "flow": "起于胸中，出属心包络，沿上肢内侧中线至中指"
+  },
+  {
+   "id": "sj",
+   "name": "手少阳三焦经",
+   "short": "三焦经",
+   "color": "#6a9f4a",
+   "yin_yang": "阳",
+   "element": "相火",
+   "description": "主头侧、耳目、胁肋与气化水道",
+   "flow": "起于无名指端，沿上肢外侧中线上行，经肩颈绕耳后至眉梢"
+  },
+  {
+   "id": "gb",
+   "name": "足少阳胆经",
+   "short": "胆经",
+   "color": "#4b8fb8",
+   "yin_yang": "阳",
+   "element": "木",
+   "description": "主头侧、颈项、胁肋与下肢外侧中线",
+   "flow": "起于目外眦，绕头侧下行颈肩胁肋，沿下肢外侧中线至第4趾"
+  },
+  {
+   "id": "lr",
+   "name": "足厥阴肝经",
+   "short": "肝经",
+   "color": "#7cae54",
+   "yin_yang": "阴",
+   "element": "木",
+   "description": "主疏泄气机、藏血调经，循行于下肢内侧中线",
+   "flow": "起于大趾端，沿下肢内侧中线上行，绕阴器入腹属肝络胆"
+  },
+  {
+   "id": "rn",
+   "name": "任脉",
+   "short": "任脉",
+   "color": "#d0475c",
+   "yin_yang": "奇经",
+   "element": "—",
+   "description": "阴脉之海，总任一身之阴，循行于身前正中线",
+   "flow": "起于会阴，沿前正中线上行至承浆，交会诸阴经"
+  },
+  {
+   "id": "du",
+   "name": "督脉",
+   "short": "督脉",
+   "color": "#a6633c",
+   "yin_yang": "奇经",
+   "element": "—",
+   "description": "阳脉之海，总督一身之阳，循行于身后正中线",
+   "flow": "起于会阴，沿后正中线上行经腰背项头至龈交，交会诸阳经"
+  },
+  {
+   "id": "ex",
+   "name": "经外奇穴",
+   "short": "奇穴",
+   "color": "#7a7f8c",
+   "yin_yang": "奇穴",
+   "element": "—",
+   "description": "历代经验效穴，未归入十四经，多为特定病症所设",
+   "flow": "无固定循行，按部位与主治经验取穴"
+  }
+ ],
+ "acupoints": [
+  {
+   "id": "chize",
+   "name": "尺泽",
+   "pinyin": "chize",
+   "code": "LU5",
+   "meridian": "lung",
+   "view": "front",
+   "side": "both",
+   "x": 56,
+   "y": 158,
+   "location": "肘横纹中，肱二头肌腱桡侧凹陷处",
+   "indication": "咳嗽、气喘、咽痛、肘臂挛痛",
+   "massage": "屈肘，拇指按揉3分钟，以酸胀为度",
+   "moxa": "一般不自行施灸，需医师辨证",
+   "caution": "局部皮肤破损禁按",
+   "pregnancy_risk": 0,
+   "common": 0,
+   "tags": [
+    "肺系",
+    "肘臂"
+   ]
+  },
+  {
+   "id": "lieque",
+   "name": "列缺",
+   "pinyin": "lieque",
+   "code": "LU7",
+   "meridian": "lung",
+   "view": "front",
+   "side": "both",
+   "x": 42,
+   "y": 186,
+   "location": "腕掌侧远端横纹上1.5寸，两肌腱之间",
+   "indication": "头痛、项强、咳嗽、咽痛（头项寻列缺）",
+   "massage": "拇指掐按2分钟，配合缓慢转颈",
+   "moxa": "可温和灸5-10分钟，防烫伤",
+   "caution": "力度宜轻，腕部有损伤者慎",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "头项",
+    "肺系",
+    "八脉交会"
+   ]
+  },
+  {
+   "id": "taiyuan",
+   "name": "太渊",
+   "pinyin": "taiyuan",
+   "code": "LU9",
+   "meridian": "lung",
+   "view": "front",
+   "side": "both",
+   "x": 38,
+   "y": 196,
+   "location": "腕掌侧远端横纹桡侧，桡动脉搏动处",
+   "indication": "咳嗽、气喘、胸痛、腕臂痛",
+   "massage": "轻按1-2分钟，勿压迫桡动脉",
+   "moxa": "不宜自行施灸",
+   "caution": "禁重力按压、禁针刺（需医师）",
+   "pregnancy_risk": 0,
+   "common": 0,
+   "tags": [
+    "肺系",
+    "脉会"
+   ]
+  },
+  {
+   "id": "shaoshang",
+   "name": "少商",
+   "pinyin": "shaoshang",
+   "code": "LU11",
+   "meridian": "lung",
+   "view": "front",
+   "side": "both",
+   "x": 28,
+   "y": 208,
+   "location": "拇指末节桡侧，指甲根角侧上方0.1寸",
+   "indication": "咽喉肿痛、发热、咳嗽",
+   "massage": "用指甲轻掐或棉签钝头点压1分钟",
+   "moxa": "禁灸；点刺放血须医师操作",
+   "caution": "不可自行针刺、孕妇慎强刺激",
+   "pregnancy_risk": 0,
+   "common": 0,
+   "tags": [
+    "咽喉",
+    "急救"
+   ]
+  },
+  {
+   "id": "shangyang",
+   "name": "商阳",
+   "pinyin": "shangyang",
+   "code": "LI1",
+   "meridian": "li",
+   "view": "front",
+   "side": "both",
+   "x": 28,
+   "y": 204,
+   "location": "食指末节桡侧，指甲根角侧上方0.1寸",
+   "indication": "咽痛、齿痛、热病、手指麻木",
+   "massage": "指甲轻掐1分钟",
+   "moxa": "禁自行施灸",
+   "caution": "不可自行针刺",
+   "pregnancy_risk": 0,
+   "common": 0,
+   "tags": [
+    "咽喉",
+    "热病"
+   ]
+  },
+  {
+   "id": "hegu",
+   "name": "合谷",
+   "pinyin": "hegu",
+   "code": "LI4",
+   "meridian": "li",
+   "view": "front",
+   "side": "both",
+   "x": 32,
+   "y": 202,
+   "location": "手背第2掌骨桡侧中点；拇食指并拢时肌肉最高点",
+   "indication": "头面诸疾、牙痛、发热、鼻塞、腹痛（面口合谷收）",
+   "massage": "拇指按揉对侧合谷3-5分钟，酸胀为宜",
+   "moxa": "可温和灸5-10分钟，孕妇禁灸",
+   "caution": "孕妇禁用或禁强刺激；体虚者勿重按",
+   "pregnancy_risk": 1,
+   "common": 1,
+   "tags": [
+    "头面",
+    "四关",
+    "孕妇慎用"
+   ]
+  },
+  {
+   "id": "shousanli",
+   "name": "手三里",
+   "pinyin": "shousanli",
+   "code": "LI10",
+   "meridian": "li",
+   "view": "front",
+   "side": "both",
+   "x": 50,
+   "y": 168,
+   "location": "前臂，肘横纹下2寸，阳溪与曲池连线上",
+   "indication": "肘臂酸痛、上肢麻木、腹痛",
+   "massage": "拇指按揉3分钟，配合屈伸肘",
+   "moxa": "温和灸10分钟",
+   "caution": "局部红肿禁按",
+   "pregnancy_risk": 0,
+   "common": 0,
+   "tags": [
+    "上肢",
+    "肠胃"
+   ]
+  },
+  {
+   "id": "quchi",
+   "name": "曲池",
+   "pinyin": "quchi",
+   "code": "LI11",
+   "meridian": "li",
+   "view": "front",
+   "side": "both",
+   "x": 56,
+   "y": 152,
+   "location": "屈肘成直角，肘横纹外端与肱骨外上髁连线中点",
+   "indication": "发热、咽痛、湿疹、肘臂痛、调节肠道功能",
+   "massage": "双手交叉，拇指按揉5分钟，以酸痛为宜",
+   "moxa": "可温和灸10分钟，热证明显者不宜",
+   "caution": "皮肤破损、孕妇慎灸",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "退热",
+    "皮肤",
+    "肠道",
+    "保健"
+   ]
+  },
+  {
+   "id": "jianyu",
+   "name": "肩髃",
+   "pinyin": "jianyu",
+   "code": "LI15",
+   "meridian": "li",
+   "view": "front",
+   "side": "both",
+   "x": 68,
+   "y": 88,
+   "location": "肩峰前下方凹陷，臂外展时出现凹陷处",
+   "indication": "肩臂疼痛、上肢不遂、肩周炎",
+   "massage": "按揉3分钟并配合肩部外展活动",
+   "moxa": "温和灸10-15分钟，注意防烫",
+   "caution": "急性红肿热痛期禁重按",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "肩颈",
+    "上肢"
+   ]
+  },
+  {
+   "id": "yingxiang",
+   "name": "迎香",
+   "pinyin": "yingxiang",
+   "code": "LI20",
+   "meridian": "li",
+   "view": "front",
+   "side": "both",
+   "x": 93,
+   "y": 42,
+   "location": "鼻翼外缘中点旁，鼻唇沟中",
+   "indication": "鼻塞、鼻炎、流涕、口眼歪斜",
+   "massage": "食指点按或沿鼻唇沟上下搓擦2分钟",
+   "moxa": "面部禁直接灸",
+   "caution": "面部禁灸、力度轻柔",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "鼻部",
+    "头面"
+   ]
+  },
+  {
+   "id": "jiache",
+   "name": "颊车",
+   "pinyin": "jiache",
+   "code": "ST6",
+   "meridian": "st",
+   "view": "front",
+   "side": "both",
+   "x": 84,
+   "y": 52,
+   "location": "下颌角前上方一横指，咬肌隆起最高点",
+   "indication": "牙痛、口眼歪斜、颊肿、张口困难",
+   "massage": "按揉2-3分钟，配合张口活动",
+   "moxa": "面部不宜直接灸",
+   "caution": "面部禁灸、急性炎症就医",
+   "pregnancy_risk": 0,
+   "common": 0,
+   "tags": [
+    "牙痛",
+    "面口"
+   ]
+  },
+  {
+   "id": "xiaguan",
+   "name": "下关",
+   "pinyin": "xiaguan",
+   "code": "ST7",
+   "meridian": "st",
+   "view": "front",
+   "side": "both",
+   "x": 82,
+   "y": 44,
+   "location": "颧弓下缘中央与下颌切迹之间凹陷",
+   "indication": "牙痛、耳鸣、面痛、颞颌关节不适",
+   "massage": "轻按2分钟，张口时凹陷更明显",
+   "moxa": "面部禁灸",
+   "caution": "禁重按、禁灸",
+   "pregnancy_risk": 0,
+   "common": 0,
+   "tags": [
+    "牙痛",
+    "耳面"
+   ]
+  },
+  {
+   "id": "tianshu",
+   "name": "天枢",
+   "pinyin": "tianshu",
+   "code": "ST25",
+   "meridian": "st",
+   "view": "front",
+   "side": "both",
+   "x": 88,
+   "y": 178,
+   "location": "腹部，脐中旁开2寸",
+   "indication": "腹胀、便秘、腹泻、消化不良（大肠募穴）",
+   "massage": "掌根顺时针揉腹并点按2分钟",
+   "moxa": "虚寒腹泻可温和灸10分钟；孕妇腹部禁灸",
+   "caution": "孕妇腹部禁灸；急腹症禁按就医",
+   "pregnancy_risk": 1,
+   "common": 1,
+   "tags": [
+    "肠胃",
+    "腹部",
+    "孕妇慎用"
+   ]
+  },
+  {
+   "id": "liangqiu",
+   "name": "梁丘",
+   "pinyin": "liangqiu",
+   "code": "ST34",
+   "meridian": "st",
+   "view": "front",
+   "side": "both",
+   "x": 80,
+   "y": 268,
+   "location": "髌底上2寸，股外侧肌与股直肌腱之间",
+   "indication": "急性胃痛、膝痛、下肢不遂",
+   "massage": "按揉3分钟，急性胃痛可重按",
+   "moxa": "温和灸10分钟",
+   "caution": "孕妇慎灸、局部肿痛慎按",
+   "pregnancy_risk": 0,
+   "common": 0,
+   "tags": [
+    "膝部",
+    "急性胃痛"
+   ]
+  },
+  {
+   "id": "dubi",
+   "name": "犊鼻",
+   "pinyin": "dubi",
+   "code": "ST35",
+   "meridian": "st",
+   "view": "front",
+   "side": "both",
+   "x": 82,
+   "y": 286,
+   "location": "屈膝，髌韧带外侧凹陷（外膝眼）",
+   "indication": "膝痛、屈伸不利、膝关节冷痛",
+   "massage": "点按2分钟，配合屈伸膝",
+   "moxa": "温和灸10-15分钟，寒湿膝痛尤宜（防烫）",
+   "caution": "关节红肿热痛（湿热）禁灸",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "膝部",
+    "艾灸常用"
+   ]
+  },
+  {
+   "id": "zusanli",
+   "name": "足三里",
+   "pinyin": "zusanli",
+   "code": "ST36",
+   "meridian": "st",
+   "view": "front",
+   "side": "both",
+   "x": 80,
+   "y": 302,
+   "location": "小腿前外侧，犊鼻下3寸，胫骨前嵴外一横指",
+   "indication": "健脾和胃、扶正培元，胃痛腹胀、乏力、保健要穴",
+   "massage": "拇指或中指按揉5分钟，每日多次，以酸胀为度",
+   "moxa": "温和灸10-15分钟，皮肤微红即可；\"若要安，三里常不干\"",
+   "caution": "实热证、阴虚发热者慎灸；防烫伤",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "保健第一穴",
+    "脾胃",
+    "艾灸常用"
+   ]
+  },
+  {
+   "id": "fenglong",
+   "name": "丰隆",
+   "pinyin": "fenglong",
+   "code": "ST40",
+   "meridian": "st",
+   "view": "front",
+   "side": "both",
+   "x": 82,
+   "y": 330,
+   "location": "小腿外侧，外踝尖上8寸，胫骨前嵴外二横指",
+   "indication": "化痰要穴：咳嗽痰多、眩晕、头重",
+   "massage": "按揉3-5分钟",
+   "moxa": "温和灸10分钟",
+   "caution": "防烫伤",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "化痰",
+    "眩晕"
+   ]
+  },
+  {
+   "id": "neiting",
+   "name": "内庭",
+   "pinyin": "neiting",
+   "code": "ST44",
+   "meridian": "st",
+   "view": "front",
+   "side": "both",
+   "x": 78,
+   "y": 392,
+   "location": "足背第2、3趾间，趾蹼缘后方赤白肉际",
+   "indication": "胃热牙痛、口臭、腹胀、足背肿痛",
+   "massage": "掐按1-2分钟",
+   "moxa": "一般不自行施灸",
+   "caution": "实热证可按摩，孕妇慎强刺激",
+   "pregnancy_risk": 0,
+   "common": 0,
+   "tags": [
+    "胃热",
+    "牙痛"
+   ]
+  },
+  {
+   "id": "taibai",
+   "name": "太白",
+   "pinyin": "taibai",
+   "code": "SP3",
+   "meridian": "sp",
+   "view": "front",
+   "side": "both",
+   "x": 76,
+   "y": 392,
+   "location": "第1跖趾关节近端赤白肉际凹陷处",
+   "indication": "腹胀、胃痛、泄泻、肢倦乏力",
+   "massage": "按揉3分钟",
+   "moxa": "温和灸10分钟，虚寒泄泻宜",
+   "caution": "防烫伤",
+   "pregnancy_risk": 0,
+   "common": 0,
+   "tags": [
+    "脾胃"
+   ]
+  },
+  {
+   "id": "gongsun",
+   "name": "公孙",
+   "pinyin": "gongsun",
+   "code": "SP4",
+   "meridian": "sp",
+   "view": "front",
+   "side": "both",
+   "x": 78,
+   "y": 382,
+   "location": "第1跖骨底前下缘赤白肉际处",
+   "indication": "胃痛、腹痛、心悸、泄泻（配内关）",
+   "massage": "按揉3分钟，常与内关同用",
+   "moxa": "温和灸10分钟",
+   "caution": "孕妇慎强刺激",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "脾胃",
+    "八脉交会"
+   ]
+  },
+  {
+   "id": "sanyinjiao",
+   "name": "三阴交",
+   "pinyin": "sanyinjiao",
+   "code": "SP6",
+   "meridian": "sp",
+   "view": "front",
+   "side": "both",
+   "x": 80,
+   "y": 352,
+   "location": "小腿内侧，内踝尖上3寸，胫骨内侧缘后际",
+   "indication": "妇科要穴：月经不调、痛经、失眠、健脾利湿",
+   "massage": "按揉3分钟；非孕期保健常用",
+   "moxa": "可温和灸10分钟治虚寒痛经；孕妇禁灸",
+   "caution": "孕妇禁用（禁针禁灸禁强按）",
+   "pregnancy_risk": 1,
+   "common": 1,
+   "tags": [
+    "妇科",
+    "孕妇禁用",
+    "保健"
+   ]
+  },
+  {
+   "id": "yinlingquan",
+   "name": "阴陵泉",
+   "pinyin": "yinlingquan",
+   "code": "SP9",
+   "meridian": "sp",
+   "view": "front",
+   "side": "both",
+   "x": 80,
+   "y": 286,
+   "location": "小腿内侧，胫骨内侧髁下缘与胫骨内侧缘之间凹陷",
+   "indication": "利水消肿、腹胀、小便不利、膝痛",
+   "massage": "按揉3分钟",
+   "moxa": "温和灸10-15分钟，寒湿者宜",
+   "caution": "孕妇慎灸",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "利湿",
+    "膝部"
+   ]
+  },
+  {
+   "id": "xuehai",
+   "name": "血海",
+   "pinyin": "xuehai",
+   "code": "SP10",
+   "meridian": "sp",
+   "view": "front",
+   "side": "both",
+   "x": 80,
+   "y": 262,
+   "location": "屈膝，髌底内侧端上2寸，股内侧肌隆起处",
+   "indication": "月经不调、湿疹、皮肤瘙痒、膝内侧痛",
+   "massage": "按揉3分钟，配合屈膝",
+   "moxa": "温和灸10分钟，血热者不宜",
+   "caution": "孕妇慎灸、皮肤破损禁按",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "皮肤科",
+    "妇科"
+   ]
+  },
+  {
+   "id": "shaohai",
+   "name": "少海",
+   "pinyin": "shaohai",
+   "code": "HT3",
+   "meridian": "ht",
+   "view": "front",
+   "side": "both",
+   "x": 54,
+   "y": 158,
+   "location": "屈肘，肘横纹内端与肱骨内上髁连线中点凹陷",
+   "indication": "心痛、肘臂挛痛、手颤",
+   "massage": "轻按2分钟",
+   "moxa": "一般不自行施灸",
+   "caution": "禁重力按压",
+   "pregnancy_risk": 0,
+   "common": 0,
+   "tags": [
+    "心胸",
+    "肘臂"
+   ]
+  },
+  {
+   "id": "tongli",
+   "name": "通里",
+   "pinyin": "tongli",
+   "code": "HT5",
+   "meridian": "ht",
+   "view": "front",
+   "side": "both",
+   "x": 40,
+   "y": 190,
+   "location": "腕掌侧远端横纹上1寸，尺侧腕屈肌腱桡侧缘",
+   "indication": "心悸、失眠、失语、腕臂痛",
+   "massage": "轻按2分钟",
+   "moxa": "温和灸5-10分钟",
+   "caution": "禁针刺（需医师）",
+   "pregnancy_risk": 0,
+   "common": 0,
+   "tags": [
+    "安神",
+    "心系"
+   ]
+  },
+  {
+   "id": "shenmen",
+   "name": "神门",
+   "pinyin": "shenmen",
+   "code": "HT7",
+   "meridian": "ht",
+   "view": "front",
+   "side": "both",
+   "x": 38,
+   "y": 198,
+   "location": "腕掌侧远端横纹尺侧端，尺侧腕屈肌腱桡侧缘",
+   "indication": "安神要穴：失眠、心悸、健忘、心烦",
+   "massage": "睡前左手拇指掐按右侧2-3分钟再换手，配合深呼吸",
+   "moxa": "温和灸5-20分钟，勿灸过量",
+   "caution": "禁针刺、防烫伤；穴区破溃禁灸",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "安神第一穴",
+    "失眠",
+    "保健"
+   ]
+  },
+  {
+   "id": "houxi",
+   "name": "后溪",
+   "pinyin": "houxi",
+   "code": "SI3",
+   "meridian": "si",
+   "view": "front",
+   "side": "both",
+   "x": 34,
+   "y": 205,
+   "location": "第5掌指关节尺侧近端赤白肉际凹陷",
+   "indication": "头项强痛、落枕、腰背痛、手指挛急（通督脉）",
+   "massage": "掐按3分钟并缓慢活动颈项",
+   "moxa": "温和灸5-10分钟",
+   "caution": "孕妇慎强刺激",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "颈项",
+    "落枕",
+    "八脉交会"
+   ]
+  },
+  {
+   "id": "yanglao",
+   "name": "养老",
+   "pinyin": "yanglao",
+   "code": "SI6",
+   "meridian": "si",
+   "view": "front",
+   "side": "both",
+   "x": 44,
+   "y": 182,
+   "location": "腕背横纹上1寸，尺骨头桡侧凹陷处",
+   "indication": "目视不明、肩臂痛、落枕、腕痛",
+   "massage": "按揉3分钟，配合转腕",
+   "moxa": "温和灸10分钟",
+   "caution": "防烫伤",
+   "pregnancy_risk": 0,
+   "common": 0,
+   "tags": [
+    "明目",
+    "颈肩"
+   ]
+  },
+  {
+   "id": "tinggong",
+   "name": "听宫",
+   "pinyin": "tinggong",
+   "code": "SI19",
+   "meridian": "si",
+   "view": "front",
+   "side": "both",
+   "x": 84,
+   "y": 40,
+   "location": "耳屏正中与下颌骨髁突之间凹陷，张口取穴",
+   "indication": "耳鸣、耳聋、牙痛、颞颌不适",
+   "massage": "张口轻按1-2分钟",
+   "moxa": "耳周禁灸",
+   "caution": "禁重按、禁灸；耳鸣持续应就医",
+   "pregnancy_risk": 0,
+   "common": 0,
+   "tags": [
+    "耳部"
+   ]
+  },
+  {
+   "id": "cuanzhu",
+   "name": "攒竹",
+   "pinyin": "cuanzhu",
+   "code": "BL2",
+   "meridian": "bl",
+   "view": "front",
+   "side": "both",
+   "x": 90,
+   "y": 30,
+   "location": "眉头凹陷中，额切迹处",
+   "indication": "头痛、眉棱骨痛、目眩、视物疲劳",
+   "massage": "双拇指轻按眉心向两侧分推2分钟",
+   "moxa": "面部禁灸",
+   "caution": "禁灸、力度轻柔",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "头面",
+    "明目"
+   ]
+  },
+  {
+   "id": "tianzhu",
+   "name": "天柱",
+   "pinyin": "tianzhu",
+   "code": "BL10",
+   "meridian": "bl",
+   "view": "back",
+   "side": "both",
+   "x": 90,
+   "y": 62,
+   "location": "颈后区，横平第2颈椎棘突上际，斜方肌外缘凹陷",
+   "indication": "头痛、项强、落枕、目眩",
+   "massage": "拇指按揉2-3分钟，配合缓慢转颈",
+   "moxa": "温和灸5-10分钟，注意头发防火",
+   "caution": "禁深部重按",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "颈项",
+    "头痛"
+   ]
+  },
+  {
+   "id": "fengmen",
+   "name": "风门",
+   "pinyin": "fengmen",
+   "code": "BL12",
+   "meridian": "bl",
+   "view": "back",
+   "side": "both",
+   "x": 88,
+   "y": 105,
+   "location": "背部，第2胸椎棘突下旁开1.5寸",
+   "indication": "感冒、咳嗽、发热、项背痛",
+   "massage": "他人协助按揉或请医师操作",
+   "moxa": "风寒感冒可温和灸10-15分钟（配大椎、肺俞）",
+   "caution": "需他人协助，防烫伤",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "感冒",
+    "艾灸常用"
+   ]
+  },
+  {
+   "id": "feishu",
+   "name": "肺俞",
+   "pinyin": "feishu",
+   "code": "BL13",
+   "meridian": "bl",
+   "view": "back",
+   "side": "both",
+   "x": 88,
+   "y": 118,
+   "location": "背部，第3胸椎棘突下旁开1.5寸",
+   "indication": "咳嗽、气喘、感冒、盗汗（肺之背俞穴）",
+   "massage": "他人协助按揉3分钟",
+   "moxa": "温和灸10-15分钟，风寒咳嗽宜",
+   "caution": "需他人协助、防烫伤；实热证慎灸",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "肺系",
+    "背俞穴",
+    "艾灸常用"
+   ]
+  },
+  {
+   "id": "xinshu",
+   "name": "心俞",
+   "pinyin": "xinshu",
+   "code": "BL15",
+   "meridian": "bl",
+   "view": "back",
+   "side": "both",
+   "x": 88,
+   "y": 138,
+   "location": "背部，第5胸椎棘突下旁开1.5寸",
+   "indication": "心悸、失眠、健忘、心烦",
+   "massage": "他人协助按揉3分钟",
+   "moxa": "温和灸10分钟，需医师辨证",
+   "caution": "需他人协助、防烫伤",
+   "pregnancy_risk": 0,
+   "common": 0,
+   "tags": [
+    "安神",
+    "背俞穴"
+   ]
+  },
+  {
+   "id": "ganshu",
+   "name": "肝俞",
+   "pinyin": "ganshu",
+   "code": "BL18",
+   "meridian": "bl",
+   "view": "back",
+   "side": "both",
+   "x": 88,
+   "y": 168,
+   "location": "背部，第9胸椎棘突下旁开1.5寸",
+   "indication": "目疾、胁痛、情绪不畅、失眠",
+   "massage": "他人协助按揉3分钟",
+   "moxa": "温和灸10分钟，需医师辨证",
+   "caution": "需他人协助、防烫伤",
+   "pregnancy_risk": 0,
+   "common": 0,
+   "tags": [
+    "情志",
+    "背俞穴"
+   ]
+  },
+  {
+   "id": "pishu",
+   "name": "pishu",
+   "pinyin": "pishu",
+   "code": "BL20",
+   "meridian": "bl",
+   "view": "back",
+   "side": "both",
+   "x": 88,
+   "y": 188,
+   "location": "背部，第11胸椎棘突下旁开1.5寸",
+   "indication": "腹胀、纳差、泄泻、乏力（脾之背俞）",
+   "massage": "他人协助按揉3分钟",
+   "moxa": "温和灸10-15分钟，虚寒泄泻宜",
+   "caution": "需他人协助、防烫伤",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "脾胃",
+    "背俞穴",
+    "艾灸常用"
+   ]
+  },
+  {
+   "id": "weishu",
+   "name": "weishu",
+   "pinyin": "weishu",
+   "code": "BL21",
+   "meridian": "bl",
+   "view": "back",
+   "side": "both",
+   "x": 88,
+   "y": 200,
+   "location": "背部，第12胸椎棘突下旁开1.5寸",
+   "indication": "胃痛、腹胀、呕吐、消化不良",
+   "massage": "他人协助按揉3分钟",
+   "moxa": "温和灸10分钟，寒性胃痛宜",
+   "caution": "需他人协助、防烫伤",
+   "pregnancy_risk": 0,
+   "common": 0,
+   "tags": [
+    "脾胃",
+    "背俞穴"
+   ]
+  },
+  {
+   "id": "shenshu",
+   "name": "shenshu",
+   "pinyin": "shenshu",
+   "code": "BL23",
+   "meridian": "bl",
+   "view": "back",
+   "side": "both",
+   "x": 88,
+   "y": 218,
+   "location": "腰部，第2腰椎棘突下旁开1.5寸",
+   "indication": "腰痛、耳鸣、遗尿、畏寒（肾之背俞）",
+   "massage": "双手搓热后按揉腰眼3分钟",
+   "moxa": "温和灸10-15分钟，肾阳虚畏寒宜（配命门）",
+   "caution": "孕妇腰骶部禁灸；防烫伤",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "腰背",
+    "补阳",
+    "艾灸常用"
+   ]
+  },
+  {
+   "id": "weizhong",
+   "name": "委中",
+   "pinyin": "weizhong",
+   "code": "BL40",
+   "meridian": "bl",
+   "view": "back",
+   "side": "both",
+   "x": 86,
+   "y": 300,
+   "location": "腘横纹中点，股二头肌腱与半腱肌腱之间",
+   "indication": "腰背痛要穴（腰背委中求）、下肢痿痹",
+   "massage": "按揉2-3分钟，力度适中",
+   "moxa": "一般不自行施灸",
+   "caution": "腘窝血管丰富，禁重按、禁针刺",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "腰背",
+    "四总穴"
+   ]
+  },
+  {
+   "id": "chengshan",
+   "name": "承山",
+   "pinyin": "chengshan",
+   "code": "BL57",
+   "meridian": "bl",
+   "view": "back",
+   "side": "both",
+   "x": 86,
+   "y": 332,
+   "location": "腓肠肌两肌腹之间凹陷的顶端",
+   "indication": "小腿抽筋、腰腿痛、痔疾",
+   "massage": "按揉3分钟，抽筋时持续按压",
+   "moxa": "温和灸10分钟",
+   "caution": "防烫伤",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "小腿",
+    "腰腿"
+   ]
+  },
+  {
+   "id": "kunlun",
+   "name": "昆仑",
+   "pinyin": "kunlun",
+   "code": "BL60",
+   "meridian": "bl",
+   "view": "back",
+   "side": "both",
+   "x": 86,
+   "y": 368,
+   "location": "外踝尖与跟腱之间凹陷处",
+   "indication": "头痛、项强、踝痛、腰骶痛",
+   "massage": "轻按2分钟",
+   "moxa": "一般不自行施灸",
+   "caution": "孕妇禁用或禁强刺激",
+   "pregnancy_risk": 1,
+   "common": 0,
+   "tags": [
+    "踝部",
+    "孕妇慎用"
+   ]
+  },
+  {
+   "id": "zhiyin",
+   "name": "至阴",
+   "pinyin": "zhiyin",
+   "code": "BL67",
+   "meridian": "bl",
+   "view": "back",
+   "side": "both",
+   "x": 86,
+   "y": 398,
+   "location": "小趾末节外侧，趾甲根角侧后方0.1寸",
+   "indication": "胎位不正（须医师）、头痛、目痛、鼻塞",
+   "massage": "棉签钝头轻压1分钟",
+   "moxa": "矫正胎位之灸须由医师操作",
+   "caution": "孕妇禁止自行保健、禁针",
+   "pregnancy_risk": 1,
+   "common": 0,
+   "tags": [
+    "孕妇禁用",
+    "胎位",
+    "头面"
+   ]
+  },
+  {
+   "id": "yongquan",
+   "name": "涌泉",
+   "pinyin": "yongquan",
+   "code": "KI1",
+   "meridian": "ki",
+   "view": "front",
+   "side": "both",
+   "x": 80,
+   "y": 404,
+   "location": "足底，屈足卷趾时足心最凹陷处（约足底前1/3）",
+   "indication": "引火归元、失眠、头晕、足心热",
+   "massage": "睡前搓擦足心至发热，每侧3-5分钟",
+   "moxa": "一般不自行施灸（足底易烫）",
+   "caution": "足底皮肤破损禁擦；孕妇慎强刺激",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "安神",
+    "引火归元",
+    "保健"
+   ]
+  },
+  {
+   "id": "taixi",
+   "name": "太溪",
+   "pinyin": "taixi",
+   "code": "KI3",
+   "meridian": "ki",
+   "view": "front",
+   "side": "both",
+   "x": 82,
+   "y": 360,
+   "location": "内踝尖与跟腱之间凹陷处",
+   "indication": "补肾要穴：腰痛、耳鸣、失眠、咽干",
+   "massage": "按揉3分钟，以酸胀为度",
+   "moxa": "温和灸10分钟，肾阳虚者宜",
+   "caution": "防烫伤",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "补肾",
+    "安神"
+   ]
+  },
+  {
+   "id": "zhaohai",
+   "name": "照海",
+   "pinyin": "zhaohai",
+   "code": "KI6",
+   "meridian": "ki",
+   "view": "front",
+   "side": "both",
+   "x": 82,
+   "y": 368,
+   "location": "内踝尖下1寸，内踝下缘边际凹陷",
+   "indication": "咽干、失眠、目赤、月经不调（通阴跷）",
+   "massage": "按揉2-3分钟",
+   "moxa": "温和灸5-10分钟",
+   "caution": "孕妇慎强刺激",
+   "pregnancy_risk": 0,
+   "common": 0,
+   "tags": [
+    "咽喉",
+    "安神",
+    "八脉交会"
+   ]
+  },
+  {
+   "id": "neiguan",
+   "name": "内关",
+   "pinyin": "neiguan",
+   "code": "PC6",
+   "meridian": "pc",
+   "view": "front",
+   "side": "both",
+   "x": 46,
+   "y": 182,
+   "location": "腕掌侧远端横纹上2寸，两筋（掌长肌腱与桡侧腕屈肌腱）之间",
+   "indication": "心悸、胸闷、胃痛、呕吐、晕车、安神（心胸内关谋）",
+   "massage": "拇指按揉3-5分钟，晕车可持续按压",
+   "moxa": "温和灸5-10分钟",
+   "caution": "禁针刺（需医师）；力度以酸胀为度",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "心胸",
+    "止呕",
+    "安神",
+    "保健"
+   ]
+  },
+  {
+   "id": "daling",
+   "name": "大陵",
+   "pinyin": "daling",
+   "code": "PC7",
+   "meridian": "pc",
+   "view": "front",
+   "side": "both",
+   "x": 42,
+   "y": 196,
+   "location": "腕掌侧远端横纹中点，两筋之间",
+   "indication": "心悸、腕痛、口臭、胸胁痛",
+   "massage": "轻按2分钟",
+   "moxa": "一般不自行施灸",
+   "caution": "禁针刺",
+   "pregnancy_risk": 0,
+   "common": 0,
+   "tags": [
+    "心胸",
+    "腕部"
+   ]
+  },
+  {
+   "id": "laogong",
+   "name": "劳宫",
+   "pinyin": "laogong",
+   "code": "PC8",
+   "meridian": "pc",
+   "view": "front",
+   "side": "both",
+   "x": 36,
+   "y": 206,
+   "location": "掌心，第2、3掌骨之间偏第3掌骨，握拳中指尖所指",
+   "indication": "心烦、口疮、手心热、掌中痛",
+   "massage": "拇指按揉对侧掌心2分钟",
+   "moxa": "禁灸",
+   "caution": "掌心禁灸、禁重掐",
+   "pregnancy_risk": 0,
+   "common": 0,
+   "tags": [
+    "清心",
+    "手心"
+   ]
+  },
+  {
+   "id": "waiguan",
+   "name": "外关",
+   "pinyin": "waiguan",
+   "code": "SJ5",
+   "meridian": "sj",
+   "view": "front",
+   "side": "both",
+   "x": 44,
+   "y": 180,
+   "location": "腕背侧远端横纹上2寸，尺骨与桡骨间隙中点",
+   "indication": "头痛、耳鸣、感冒、胁痛、上肢痹痛",
+   "massage": "按揉3分钟",
+   "moxa": "温和灸10分钟",
+   "caution": "防烫伤",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "头侧",
+    "感冒",
+    "八脉交会"
+   ]
+  },
+  {
+   "id": "zhigou",
+   "name": "支沟",
+   "pinyin": "zhigou",
+   "code": "SJ6",
+   "meridian": "sj",
+   "view": "front",
+   "side": "both",
+   "x": 46,
+   "y": 172,
+   "location": "腕背横纹上3寸，尺骨与桡骨之间",
+   "indication": "便秘要穴、胁痛、耳鸣",
+   "massage": "按揉3-5分钟，配合腹式呼吸",
+   "moxa": "温和灸10分钟",
+   "caution": "孕妇慎强刺激",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "便秘",
+    "胁痛"
+   ]
+  },
+  {
+   "id": "yifeng",
+   "name": "翳风",
+   "pinyin": "yifeng",
+   "code": "SJ17",
+   "meridian": "sj",
+   "view": "back",
+   "side": "both",
+   "x": 82,
+   "y": 52,
+   "location": "耳垂后方，乳突与下颌角之间凹陷处",
+   "indication": "耳鸣、耳聋、口眼歪斜、牙痛",
+   "massage": "轻按1-2分钟",
+   "moxa": "耳周禁灸",
+   "caution": "禁重按、禁灸",
+   "pregnancy_risk": 0,
+   "common": 0,
+   "tags": [
+    "耳部",
+    "面口"
+   ]
+  },
+  {
+   "id": "fengchi",
+   "name": "风池",
+   "pinyin": "fengchi",
+   "code": "GB20",
+   "meridian": "gb",
+   "view": "back",
+   "side": "both",
+   "x": 90,
+   "y": 60,
+   "location": "颈后区，枕骨之下，胸锁乳突肌与斜方肌上端之间凹陷",
+   "indication": "头痛、眩晕、感冒、颈项强痛、目疾",
+   "massage": "双拇指向上对侧轻按揉2-3分钟",
+   "moxa": "温和灸5-10分钟，注意头发防火",
+   "caution": "深部邻近延髓，禁重按深刺激；禁针刺",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "颈项",
+    "头风",
+    "感冒"
+   ]
+  },
+  {
+   "id": "jianjing",
+   "name": "肩井",
+   "pinyin": "jianjing",
+   "code": "GB21",
+   "meridian": "gb",
+   "view": "back",
+   "side": "both",
+   "x": 78,
+   "y": 88,
+   "location": "肩胛区，第7颈椎棘突与肩峰最外侧点连线中点",
+   "indication": "肩颈痛、落枕、上肢不遂、乳痈",
+   "massage": "拿捏按揉2-3分钟，力度适中",
+   "moxa": "一般不自行施灸",
+   "caution": "孕妇禁用（禁针禁重刺激）；禁深部重按",
+   "pregnancy_risk": 1,
+   "common": 1,
+   "tags": [
+    "肩颈",
+    "孕妇禁用"
+   ]
+  },
+  {
+   "id": "huantiao",
+   "name": "huantiao",
+   "pinyin": "huantiao",
+   "code": "GB30",
+   "meridian": "gb",
+   "view": "back",
+   "side": "both",
+   "x": 78,
+   "y": 238,
+   "location": "臀部，股骨大转子最凸点与骶管裂孔连线外1/3与内2/3交点",
+   "indication": "腰腿痛、坐骨神经痛、下肢痿痹",
+   "massage": "侧卧由他人协助按揉或肘按3分钟",
+   "moxa": "温和灸10-15分钟需他人协助",
+   "caution": "针刺须医师；孕妇慎",
+   "pregnancy_risk": 0,
+   "common": 0,
+   "tags": [
+    "腰腿",
+    "坐骨神经"
+   ]
+  },
+  {
+   "id": "yanglingquan",
+   "name": "阳陵泉",
+   "pinyin": "yanglingquan",
+   "code": "GB34",
+   "meridian": "gb",
+   "view": "front",
+   "side": "both",
+   "x": 84,
+   "y": 290,
+   "location": "小腿外侧，腓骨头前下方凹陷处",
+   "indication": "筋会：膝痛、胁痛、下肢麻木、口苦",
+   "massage": "按揉3分钟，配合屈伸膝",
+   "moxa": "温和灸10-15分钟，寒湿膝痹宜",
+   "caution": "关节红肿热痛慎灸",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "膝部",
+    "筋会",
+    "艾灸常用"
+   ]
+  },
+  {
+   "id": "xuanzhong",
+   "name": "悬钟",
+   "pinyin": "xuanzhong",
+   "code": "GB39",
+   "meridian": "gb",
+   "view": "front",
+   "side": "both",
+   "x": 86,
+   "y": 348,
+   "location": "小腿外侧，外踝尖上3寸，腓骨前缘",
+   "indication": "髓会：颈项强痛、下肢无力、头晕",
+   "massage": "按揉3分钟",
+   "moxa": "温和灸10分钟",
+   "caution": "防烫伤",
+   "pregnancy_risk": 0,
+   "common": 0,
+   "tags": [
+    "颈项",
+    "髓会"
+   ]
+  },
+  {
+   "id": "zulinqi",
+   "name": "足临泣",
+   "pinyin": "zulinqi",
+   "code": "GB41",
+   "meridian": "gb",
+   "view": "front",
+   "side": "both",
+   "x": 84,
+   "y": 390,
+   "location": "足背第4、5跖骨底结合部前方凹陷",
+   "indication": "头痛、目痛、胁痛、足背肿痛",
+   "massage": "按揉2分钟",
+   "moxa": "一般不自行施灸",
+   "caution": "孕妇慎强刺激",
+   "pregnancy_risk": 0,
+   "common": 0,
+   "tags": [
+    "头侧",
+    "八脉交会"
+   ]
+  },
+  {
+   "id": "xingjian",
+   "name": "行间",
+   "pinyin": "xingjian",
+   "code": "LR2",
+   "meridian": "lr",
+   "view": "front",
+   "side": "both",
+   "x": 76,
+   "y": 392,
+   "location": "足背第1、2趾间，趾蹼缘后方赤白肉际",
+   "indication": "目赤、头痛、易怒、胁痛（清肝火）",
+   "massage": "掐按2分钟",
+   "moxa": "一般不自行施灸",
+   "caution": "孕妇慎强刺激",
+   "pregnancy_risk": 0,
+   "common": 0,
+   "tags": [
+    "清肝",
+    "情志"
+   ]
+  },
+  {
+   "id": "taichong",
+   "name": "太冲",
+   "pinyin": "taichong",
+   "code": "LR3",
+   "meridian": "lr",
+   "view": "front",
+   "side": "both",
+   "x": 78,
+   "y": 384,
+   "location": "足背第1、2跖骨间，跖骨底结合部前方凹陷",
+   "indication": "平肝息风、情绪不畅、头痛、月经不调",
+   "massage": "从趾向踝方向推按3分钟；配合谷称\"四关\"",
+   "moxa": "温和灸5-10分钟，肝火旺者不宜",
+   "caution": "孕妇慎强刺激",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "情志",
+    "四关",
+    "头面"
+   ]
+  },
+  {
+   "id": "qimen",
+   "name": "qimen",
+   "pinyin": "qimen",
+   "code": "LR14",
+   "meridian": "lr",
+   "view": "front",
+   "side": "both",
+   "x": 80,
+   "y": 120,
+   "location": "胸部，第6肋间隙，前正中线旁开4寸",
+   "indication": "胸胁胀痛、呕吐、乳胀（肝之募穴）",
+   "massage": "沿肋间轻抚按揉2分钟",
+   "moxa": "不宜自行施灸",
+   "caution": "禁重按、禁针刺（需医师）",
+   "pregnancy_risk": 0,
+   "common": 0,
+   "tags": [
+    "胸胁",
+    "募穴"
+   ]
+  },
+  {
+   "id": "guanyuan",
+   "name": "关元",
+   "pinyin": "guanyuan",
+   "code": "RN4",
+   "meridian": "rn",
+   "view": "front",
+   "side": "mid",
+   "x": 100,
+   "y": 196,
+   "location": "下腹部，脐中下3寸，前正中线上",
+   "indication": "培元固本：虚寒腹痛、痛经、遗尿、乏力（小肠募）",
+   "massage": "掌根轻揉小腹3分钟，顺时针",
+   "moxa": "温和灸10-15分钟，虚寒痛经与阳虚者宜",
+   "caution": "孕妇腹部禁灸；实热证、阴虚发热慎灸",
+   "pregnancy_risk": 1,
+   "common": 1,
+   "tags": [
+    "补阳",
+    "妇科",
+    "艾灸常用",
+    "孕妇慎用"
+   ]
+  },
+  {
+   "id": "qihai",
+   "name": "气海",
+   "pinyin": "qihai",
+   "code": "RN6",
+   "meridian": "rn",
+   "view": "front",
+   "side": "mid",
+   "x": 100,
+   "y": 186,
+   "location": "下腹部，脐中下1.5寸，前正中线上",
+   "indication": "气虚乏力、腹痛、月经不调、遗尿",
+   "massage": "掌根轻揉3分钟",
+   "moxa": "温和灸10-15分钟，气虚畏寒者宜",
+   "caution": "孕妇腹部禁灸",
+   "pregnancy_risk": 1,
+   "common": 1,
+   "tags": [
+    "补气",
+    "保健",
+    "艾灸常用"
+   ]
+  },
+  {
+   "id": "shenque",
+   "name": "神阙",
+   "pinyin": "shenque",
+   "code": "RN8",
+   "meridian": "rn",
+   "view": "front",
+   "side": "mid",
+   "x": 100,
+   "y": 175,
+   "location": "脐窝中央",
+   "indication": "腹痛、泄泻、虚寒、虚脱（隔盐灸）",
+   "massage": "掌心搓热温敷脐部，勿重力按压",
+   "moxa": "仅由专业医师行隔盐灸，禁针",
+   "caution": "禁针、禁自行施灸；脐部破损禁按",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "腹部",
+    "急救",
+    "禁针"
+   ]
+  },
+  {
+   "id": "zhongwan",
+   "name": "zhongwan",
+   "pinyin": "zhongwan",
+   "code": "RN12",
+   "meridian": "rn",
+   "view": "front",
+   "side": "mid",
+   "x": 100,
+   "y": 155,
+   "location": "上腹部，脐中上4寸，前正中线上",
+   "indication": "胃痛、腹胀、呕吐、纳差（胃之募穴）",
+   "massage": "掌根顺时针揉按3分钟",
+   "moxa": "寒性胃痛可隔姜灸中脘配足三里，每穴10-15分钟",
+   "caution": "饭后勿重按；实热证慎灸",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "脾胃",
+    "艾灸常用"
+   ]
+  },
+  {
+   "id": "danzhong",
+   "name": "膻中",
+   "pinyin": "danzhong",
+   "code": "RN17",
+   "meridian": "rn",
+   "view": "front",
+   "side": "mid",
+   "x": 100,
+   "y": 120,
+   "location": "胸部，横平第4肋间，前正中线上（两乳头连线中点）",
+   "indication": "胸闷、心悸、咳嗽、乳少（气会）",
+   "massage": "拇指按揉或上下推擦2-3分钟",
+   "moxa": "温和灸5-10分钟，需谨慎",
+   "caution": "禁重按、防烫伤",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "心胸",
+    "气会"
+   ]
+  },
+  {
+   "id": "tiantu",
+   "name": "tiantu",
+   "pinyin": "tiantu",
+   "code": "RN22",
+   "meridian": "rn",
+   "view": "front",
+   "side": "mid",
+   "x": 100,
+   "y": 80,
+   "location": "颈前区，胸骨上窝中央，前正中线上",
+   "indication": "咳嗽、气喘、咽痛、梅核气",
+   "massage": "指腹极轻按揉1分钟",
+   "moxa": "不宜自行施灸",
+   "caution": "禁重按、禁深刺激（邻近气管）",
+   "pregnancy_risk": 0,
+   "common": 0,
+   "tags": [
+    "咽喉",
+    "肺系"
+   ]
+  },
+  {
+   "id": "yaoyangguan",
+   "name": "腰阳关",
+   "pinyin": "yaoyangguan",
+   "code": "DU3",
+   "meridian": "du",
+   "view": "back",
+   "side": "mid",
+   "x": 100,
+   "y": 235,
+   "location": "腰部，第4腰椎棘突下凹陷中，后正中线上",
+   "indication": "腰骶痛、下肢麻木、月经不调",
+   "massage": "搓热掌心按揉腰骶3分钟",
+   "moxa": "温和灸10-15分钟，寒湿腰痛宜",
+   "caution": "孕妇腰骶部禁灸",
+   "pregnancy_risk": 0,
+   "common": 0,
+   "tags": [
+    "腰背",
+    "艾灸常用"
+   ]
+  },
+  {
+   "id": "mingmen",
+   "name": "命门",
+   "pinyin": "mingmen",
+   "code": "DU4",
+   "meridian": "du",
+   "view": "back",
+   "side": "mid",
+   "x": 100,
+   "y": 216,
+   "location": "腰部，第2腰椎棘突下凹陷中，后正中线上",
+   "indication": "腰痛、畏寒、肾阳虚、遗尿",
+   "massage": "搓热掌心横擦命门至发热",
+   "moxa": "温和灸10-15分钟，配肾俞补阳",
+   "caution": "孕妇腰骶部慎灸；实热证慎灸",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "补阳",
+    "腰背",
+    "艾灸常用"
+   ]
+  },
+  {
+   "id": "dazhui",
+   "name": "大椎",
+   "pinyin": "dazhui",
+   "code": "DU14",
+   "meridian": "du",
+   "view": "back",
+   "side": "mid",
+   "x": 100,
+   "y": 86,
+   "location": "颈后，第7颈椎棘突下凹陷中，后正中线上",
+   "indication": "感冒发热、咳嗽、颈项痛（诸阳之会）",
+   "massage": "按揉或搓擦至局部温热",
+   "moxa": "风寒感冒温和灸大椎、风门、肺俞各10-15分钟",
+   "caution": "高热实热证不宜灸；防烫伤",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "感冒",
+    "退热",
+    "艾灸常用"
+   ]
+  },
+  {
+   "id": "fengfu",
+   "name": "风府",
+   "pinyin": "fengfu",
+   "code": "DU16",
+   "meridian": "du",
+   "view": "back",
+   "side": "mid",
+   "x": 100,
+   "y": 52,
+   "location": "颈后区，枕外隆凸直下，两侧斜方肌之间凹陷",
+   "indication": "头痛、项强、眩晕、感冒",
+   "massage": "极轻按揉1分钟",
+   "moxa": "不宜自行施灸",
+   "caution": "深部邻近延髓，禁重按、禁针刺",
+   "pregnancy_risk": 0,
+   "common": 0,
+   "tags": [
+    "头项",
+    "禁针"
+   ]
+  },
+  {
+   "id": "baihui",
+   "name": "百会",
+   "pinyin": "baihui",
+   "code": "DU20",
+   "meridian": "du",
+   "view": "back",
+   "side": "mid",
+   "x": 100,
+   "y": 14,
+   "location": "头部，前发际正中直上5寸，两耳尖连线中点",
+   "indication": "眩晕、头痛、失眠、健忘、升提阳气",
+   "massage": "指腹轻按或梳头式点叩2-3分钟",
+   "moxa": "温和灸5-10分钟需他人协助，注意头发防火",
+   "caution": "禁重按、禁针刺；高血压急性期慎",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "安神",
+    "升阳",
+    "头面"
+   ]
+  },
+  {
+   "id": "yintang",
+   "name": "印堂",
+   "pinyin": "yintang",
+   "code": "EX-HN3",
+   "meridian": "ex",
+   "view": "front",
+   "side": "mid",
+   "x": 100,
+   "y": 30,
+   "location": "两眉毛内侧端中间的凹陷处",
+   "indication": "头痛、失眠、鼻塞、心烦",
+   "massage": "指腹轻按或沿眉心上下推2分钟",
+   "moxa": "面部禁灸",
+   "caution": "禁灸、禁重按",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "安神",
+    "头面",
+    "奇穴"
+   ]
+  },
+  {
+   "id": "taiyang",
+   "name": "太阳",
+   "pinyin": "taiyang",
+   "code": "EX-HN5",
+   "meridian": "ex",
+   "view": "front",
+   "side": "both",
+   "x": 80,
+   "y": 36,
+   "location": "颞部，眉梢与目外眦之间向后约一横指凹陷",
+   "indication": "偏头痛、目赤、头晕、眼疲劳",
+   "massage": "双食指按揉2分钟，向后上方轻推",
+   "moxa": "头侧禁直接灸",
+   "caution": "禁灸、力度轻柔",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "头痛",
+    "奇穴"
+   ]
+  },
+  {
+   "id": "sishencong",
+   "name": "四神聪",
+   "pinyin": "sishencong",
+   "code": "EX-HN1",
+   "meridian": "ex",
+   "view": "back",
+   "side": "mid",
+   "x": 100,
+   "y": 10,
+   "location": "头顶部，百会前后左右各1寸，共4穴",
+   "indication": "失眠、头痛、健忘、眩晕",
+   "massage": "五指轻叩或指腹点按头皮2分钟",
+   "moxa": "不宜自行施灸",
+   "caution": "禁针刺、禁重按",
+   "pregnancy_risk": 0,
+   "common": 0,
+   "tags": [
+    "安神",
+    "奇穴"
+   ]
+  },
+  {
+   "id": "anmian",
+   "name": "安眠",
+   "pinyin": "anmian",
+   "code": "EX",
+   "meridian": "ex",
+   "view": "back",
+   "side": "both",
+   "x": 88,
+   "y": 48,
+   "location": "项部，翳风与风池连线中点",
+   "indication": "失眠、头痛、心悸、烦躁",
+   "massage": "睡前按揉2-3分钟，配合深呼吸",
+   "moxa": "温和灸5分钟需他人协助，注意防火",
+   "caution": "禁深部重按",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "安神",
+    "奇穴"
+   ]
+  },
+  {
+   "id": "dingchuan",
+   "name": "定喘",
+   "pinyin": "dingchuan",
+   "code": "EX-B1",
+   "meridian": "ex",
+   "view": "back",
+   "side": "both",
+   "x": 96,
+   "y": 92,
+   "location": "背部，第7颈椎棘突下旁开0.5寸",
+   "indication": "咳嗽、气喘、项背痛",
+   "massage": "他人协助按揉2分钟",
+   "moxa": "温和灸10分钟，寒性咳喘宜",
+   "caution": "需他人协助、防烫伤",
+   "pregnancy_risk": 0,
+   "common": 0,
+   "tags": [
+    "咳喘",
+    "奇穴"
+   ]
+  },
+  {
+   "id": "xiyan",
+   "name": "膝眼",
+   "pinyin": "xiyan",
+   "code": "EX-LE4",
+   "meridian": "ex",
+   "view": "front",
+   "side": "both",
+   "x": 82,
+   "y": 288,
+   "location": "屈膝，髌韧带两侧凹陷（内外膝眼）",
+   "indication": "膝痛、膝关节屈伸不利",
+   "massage": "双拇指点按2分钟，配合屈伸膝",
+   "moxa": "温和灸10-15分钟，寒湿膝痛宜",
+   "caution": "关节红肿热痛禁灸",
+   "pregnancy_risk": 0,
+   "common": 1,
+   "tags": [
+    "膝部",
+    "艾灸常用",
+    "奇穴"
+   ]
+  }
+ ],
+ "conditions": [
+  {
+   "id": "insomnia",
+   "name": "失眠",
+   "category": "神志·睡眠",
+   "summary": "以安神定志为主，睡前轻柔按摩最宜，重在规律作息",
+   "symptoms": "入睡困难、多梦易醒、心悸健忘、白天困倦",
+   "massage_guide": "睡前1小时：神门每侧掐按2-3分钟→内关3分钟→涌泉搓擦至发热；配合深呼吸，力度轻缓，避免兴奋性刺激",
+   "moxa_guide": "虚寒体质可温和灸神门、百会各5-10分钟；阴虚火旺、五心烦热者不宜自行艾灸",
+   "caution": "长期失眠、伴情绪障碍或器质性疾病应就医；孕妇慎灸腰腹；本节内容仅供学习参考",
+   "suitable_moxa": 1,
+   "points": [
+    {
+     "id": "shenmen",
+     "reason": "养心安神第一要穴，睡前掐按助眠"
+    },
+    {
+     "id": "neiguan",
+     "reason": "宽胸宁心，缓解心悸心烦"
+    },
+    {
+     "id": "yongquan",
+     "reason": "引火归元，搓擦足心促进入睡"
+    },
+    {
+     "id": "anmian",
+     "reason": "经验效穴，专治失眠"
+    },
+    {
+     "id": "baihui",
+     "reason": "升提阳气、调节头部气血"
+    }
+   ]
+  },
+  {
+   "id": "headache",
+   "name": "头痛",
+   "category": "头面·疼痛",
+   "summary": "分清外感/内伤与部位取穴，头项寻列缺、头侧取风池",
+   "symptoms": "前额痛、偏头痛、后项痛、头胀眩晕",
+   "massage_guide": "按部位：前额配印堂攒竹；偏头配太阳、外关；后项配风池、天柱、后溪；每穴按揉2-3分钟，配合缓慢转颈",
+   "moxa_guide": "风寒头痛可温和灸风池、大椎各5-10分钟；肝火上炎、高热头痛禁灸",
+   "caution": "突发剧烈头痛、伴呕吐/肢体无力/发热须立即就医；风池、风府禁深部重按；禁针刺",
+   "suitable_moxa": 1,
+   "points": [
+    {
+     "id": "fengchi",
+     "reason": "祛风通络，治头项强痛与眩晕"
+    },
+    {
+     "id": "lieque",
+     "reason": "头项寻列缺，善治外感头痛项强"
+    },
+    {
+     "id": "taiyang",
+     "reason": "偏头痛与目胀的经验要穴"
+    },
+    {
+     "id": "houxi",
+     "reason": "通督脉，缓解后头与项部牵痛"
+    },
+    {
+     "id": "yintang",
+     "reason": "宁神止痛，缓解前额胀痛"
+    }
+   ]
+  },
+  {
+   "id": "neck",
+   "name": "颈肩痛/落枕",
+   "category": "骨伤·颈肩",
+   "summary": "久坐低头族高发，按摩配合活动度训练，忌暴力扳颈",
+   "symptoms": "颈项僵硬、转头受限、肩背酸痛、上肢麻木",
+   "massage_guide": "风池、天柱按揉2-3分钟→肩井拿捏2分钟→后溪掐按同时缓慢转颈→肩髃活动肩关节；每日2次，动作缓慢",
+   "moxa_guide": "风寒型颈僵可温和灸大椎、风门各10分钟，注意头发与衣领防火",
+   "caution": "伴上肢放射痛、麻木无力或头晕呕吐应就医排查颈椎病；肩井孕妇禁用；风池禁深按；禁自行针刺",
+   "suitable_moxa": 1,
+   "points": [
+    {
+     "id": "fengchi",
+     "reason": "疏风通络，缓解颈项强痛"
+    },
+    {
+     "id": "houxi",
+     "reason": "八脉交会通督脉，落枕效穴"
+    },
+    {
+     "id": "jianjing",
+     "reason": "拿捏肩井放松斜方肌（孕妇禁用）"
+    },
+    {
+     "id": "tianzhu",
+     "reason": "项部局部取穴，改善僵硬"
+    },
+    {
+     "id": "jianyu",
+     "reason": "肩臂活动不利配穴"
+    }
+   ]
+  },
+  {
+   "id": "cold",
+   "name": "风寒感冒",
+   "category": "肺系·外感",
+   "summary": "初起恶寒重、发热轻、无汗，宜温通散寒；风热/高热不宜灸",
+   "symptoms": "恶寒、鼻塞流清涕、头项强痛、咳嗽",
+   "massage_guide": "迎香点按2分钟通鼻→合谷、外关各3分钟→风池轻揉；注意保暖、饮温水、充分休息",
+   "moxa_guide": "艾条温和灸大椎、风门、肺俞各10-15分钟，灸后避风保暖、饮温水，每日1次",
+   "caution": "高热、咽痛明显（风热）禁灸；实热证、阴虚发热者不宜灸；持续高热或呼吸困难须就医",
+   "suitable_moxa": 1,
+   "points": [
+    {
+     "id": "dazhui",
+     "reason": "诸阳之会，风寒感冒灸之温通散寒"
+    },
+    {
+     "id": "fengmen",
+     "reason": "风邪出入之门，配大椎肺俞"
+    },
+    {
+     "id": "feishu",
+     "reason": "肺之背俞，调肺气止咳"
+    },
+    {
+     "id": "hegu",
+     "reason": "面口合谷收，通鼻窍、解表"
+    },
+    {
+     "id": "yingxiang",
+     "reason": "局部通鼻塞流涕"
+    }
+   ]
+  },
+  {
+   "id": "stomachache",
+   "name": "胃脘痛（寒性）",
+   "category": "脾胃·消化",
+   "summary": "寒邪客胃或饮食生冷所致，得温则舒；急腹症须就医",
+   "symptoms": "胃部冷痛、遇寒加重、腹胀、纳差、喜温饮",
+   "massage_guide": "中脘掌根顺时针揉3分钟→足三里按揉5分钟→内关3分钟止呕；饭后半小时再操作",
+   "moxa_guide": "隔姜灸中脘、足三里（寒湿胃痛经典配伍），每穴10-15分钟；或温和灸胃俞",
+   "caution": "剧烈持续腹痛、呕血黑便、板状腹立即就医；实热胃痛、阴虚发热禁灸；孕妇腹部禁灸",
+   "suitable_moxa": 1,
+   "points": [
+    {
+     "id": "zhongwan",
+     "reason": "胃之募穴，和胃止痛"
+    },
+    {
+     "id": "zusanli",
+     "reason": "健脾和胃第一保健穴"
+    },
+    {
+     "id": "neiguan",
+     "reason": "宽胸止呕、缓解胃气上逆"
+    },
+    {
+     "id": "weishu",
+     "reason": "胃之背俞，寒性胃痛可温和灸"
+    },
+    {
+     "id": "gongsun",
+     "reason": "配内关调中焦气机"
+    }
+   ]
+  },
+  {
+   "id": "constipation",
+   "name": "便秘",
+   "category": "脾胃·肠道",
+   "summary": "以通腑行气为主，配合腹部按摩与纤维摄入",
+   "symptoms": "排便困难、间隔延长、腹胀、口干",
+   "massage_guide": "支沟按揉3-5分钟（便秘要穴）→天枢点按2分钟→顺时针揉腹5分钟→足三里3分钟；配合腹式呼吸",
+   "moxa_guide": "虚寒型便秘可温和灸天枢、关元各10分钟；实热型禁灸",
+   "caution": "便血、体重骤降、长期便秘或腹痛剧烈须就医；孕妇腹部禁灸禁重按",
+   "suitable_moxa": 1,
+   "points": [
+    {
+     "id": "zhigou",
+     "reason": "三焦经便秘要穴，行气通腑"
+    },
+    {
+     "id": "tianshu",
+     "reason": "大肠募穴，双向调节肠道"
+    },
+    {
+     "id": "zusanli",
+     "reason": "推动脾胃运化与肠蠕动"
+    },
+    {
+     "id": "qihai",
+     "reason": "气虚型便秘配穴，补气推动"
+    },
+    {
+     "id": "neiting",
+     "reason": "胃热津伤型配穴，清胃热"
+    }
+   ]
+  },
+  {
+   "id": "diarrhea",
+   "name": "虚寒泄泻",
+   "category": "脾胃·肠道",
+   "summary": "虚寒、五更泄、慢性泄泻宜温灸；急性感染性腹泻须就医",
+   "symptoms": "晨起腹泻、腹部冷痛、喜温喜按、完谷不化",
+   "massage_guide": "神阙掌心温敷→天枢点按2分钟→足三里按揉5分钟；忌生冷",
+   "moxa_guide": "隔盐灸神阙（须专业医师）或温和灸天枢、脾俞、足三里各10-15分钟",
+   "caution": "发热、脓血便、明显脱水立即就医；孕妇腹部禁灸；实热证禁灸",
+   "suitable_moxa": 1,
+   "points": [
+    {
+     "id": "tianshu",
+     "reason": "大肠募穴，调理肠腑"
+    },
+    {
+     "id": "shenque",
+     "reason": "温阳固脱，隔盐灸经典穴"
+    },
+    {
+     "id": "pishu",
+     "reason": "脾之背俞，温运中焦"
+    },
+    {
+     "id": "zusanli",
+     "reason": "健脾止泻、扶正"
+    },
+    {
+     "id": "guanyuan",
+     "reason": "温补下元，五更泄配穴（孕妇禁灸）"
+    }
+   ]
+  },
+  {
+   "id": "dysmenorrhea",
+   "name": "痛经（虚寒型）",
+   "category": "妇科·经带",
+   "summary": "寒凝血滞型小腹冷痛、得温则减，艾灸效果明确",
+   "symptoms": "经行小腹冷痛、畏寒、经色暗有块、手足不温",
+   "massage_guide": "经前一周起：关元、气海掌根轻揉3分钟→三阴交按揉3分钟（非经期可用）；经期腹部手法宜轻",
+   "moxa_guide": "温和灸关元、气海各10-15分钟，经前3-5天开始，皮肤微红即止",
+   "caution": "非孕期方可按揉三阴交与灸腹；孕妇腹部腰骶禁灸；经量过多、剧痛或异常出血须及时就医（妇科）",
+   "suitable_moxa": 1,
+   "points": [
+    {
+     "id": "guanyuan",
+     "reason": "培元固本，虚寒痛经灸之温通"
+    },
+    {
+     "id": "qihai",
+     "reason": "补气温经，缓解小腹冷痛"
+    },
+    {
+     "id": "sanyinjiao",
+     "reason": "妇科总穴，调经止痛（孕妇禁用）"
+    },
+    {
+     "id": "xuehai",
+     "reason": "活血调经"
+    },
+    {
+     "id": "mingmen",
+     "reason": "温补肾阳，畏寒者配灸"
+    }
+   ]
+  },
+  {
+   "id": "kneepain",
+   "name": "膝痛（寒湿痹）",
+   "category": "骨伤·下肢",
+   "summary": "风寒湿痹阻膝部经络，遇寒加重，温灸与局部取穴并重",
+   "symptoms": "膝部冷痛、屈伸不利、遇寒加重、晨僵",
+   "massage_guide": "犊鼻、内/外膝眼点按2分钟→梁丘、血海、阳陵泉各3分钟→配合缓慢屈伸膝，避免负重深蹲",
+   "moxa_guide": "温和灸犊鼻、梁丘、血海、阳陵泉及膝周局部，每穴10-15分钟，防烫伤",
+   "caution": "膝关节红肿热痛（湿热/急性炎症）禁灸；外伤肿胀、绞锁、明显畸形须就医",
+   "suitable_moxa": 1,
+   "points": [
+    {
+     "id": "dubi",
+     "reason": "外膝眼，膝痛局部取穴"
+    },
+    {
+     "id": "xiyan",
+     "reason": "内外膝眼，改善屈伸"
+    },
+    {
+     "id": "liangqiu",
+     "reason": "胃经郄穴，缓解膝部急性痛"
+    },
+    {
+     "id": "xuehai",
+     "reason": "活血通络，膝内侧痛"
+    },
+    {
+     "id": "yanglingquan",
+     "reason": "筋会，膝痛与下肢筋脉不利"
+    }
+   ]
+  },
+  {
+   "id": "lumbago",
+   "name": "腰痛（肾虚/寒湿）",
+   "category": "骨伤·腰背",
+   "summary": "腰背委中求，腰部温擦配合远端取穴",
+   "symptoms": "腰部酸痛、遇劳加重、畏寒、转侧不利",
+   "massage_guide": "双手搓热横擦命门、肾俞至发热→委中按揉2-3分钟→承山3分钟；避免久坐与弯腰搬重物",
+   "moxa_guide": "温和灸命门、肾俞、腰阳关各10-15分钟，寒湿腰痛尤宜，需他人协助防烫",
+   "caution": "伴下肢放射痛、麻木、大小便异常须就医排查腰椎间盘突出；孕妇腰骶部禁灸",
+   "suitable_moxa": 1,
+   "points": [
+    {
+     "id": "shenshu",
+     "reason": "肾之背俞，补肾强腰"
+    },
+    {
+     "id": "mingmen",
+     "reason": "温补肾阳，腰部冷痛"
+    },
+    {
+     "id": "weizhong",
+     "reason": "腰背委中求，远端取穴"
+    },
+    {
+     "id": "yaoyangguan",
+     "reason": "腰骶痛局部取穴"
+    },
+    {
+     "id": "chengshan",
+     "reason": "缓解腰腿牵痛与小腿抽筋"
+    }
+   ]
+  },
+  {
+   "id": "dizziness",
+   "name": "眩晕",
+   "category": "头面·神志",
+   "summary": "虚实皆可见，肝阳上亢与气血不足取穴不同",
+   "symptoms": "头晕目眩、头重、耳鸣、站立不稳",
+   "massage_guide": "百会轻叩2分钟→风池轻揉2分钟→太溪按揉3分钟；肝火旺者加太冲推按；动作放缓防跌倒",
+   "moxa_guide": "气血虚、阳虚者温和灸百会5-10分钟需协助；肝阳上亢、阴虚火旺禁灸",
+   "caution": "突发眩晕伴言语不清、肢体无力、剧烈呕吐须立即就医；风池、风府禁深按；禁针刺",
+   "suitable_moxa": 1,
+   "points": [
+    {
+     "id": "baihui",
+     "reason": "升提阳气、醒脑开窍"
+    },
+    {
+     "id": "fengchi",
+     "reason": "清头目、祛风止眩"
+    },
+    {
+     "id": "taixi",
+     "reason": "补肾填精，肾精不足型眩晕"
+    },
+    {
+     "id": "fenglong",
+     "reason": "化痰要穴，痰浊中阻型头重"
+    },
+    {
+     "id": "taichong",
+     "reason": "平肝息风，肝阳上亢型"
+    }
+   ]
+  },
+  {
+   "id": "palpitation",
+   "name": "心悸/焦虑",
+   "category": "神志·心胸",
+   "summary": "宁心安神、宽胸理气，发作期以休息为先",
+   "symptoms": "心慌、胸闷、紧张不安、眠差、易惊",
+   "massage_guide": "内关按揉3-5分钟（心胸内关谋）→神门掐按2分钟→膻中推擦2分钟；配合缓慢深呼吸",
+   "moxa_guide": "虚寒体质可温和灸膻中、心俞各5-10分钟，需医师辨证",
+   "caution": "持续胸痛、胸闷伴冷汗/放射痛须立即就医排除心脏急症；禁自行针刺；本节仅供学习参考",
+   "suitable_moxa": 1,
+   "points": [
+    {
+     "id": "neiguan",
+     "reason": "心胸内关谋，宁心宽胸"
+    },
+    {
+     "id": "shenmen",
+     "reason": "养心安神，缓解心烦惊悸"
+    },
+    {
+     "id": "danzhong",
+     "reason": "气会，宽胸理气"
+    },
+    {
+     "id": "xinshu",
+     "reason": "心之背俞，安神定悸"
+    },
+    {
+     "id": "gongsun",
+     "reason": "配内关调心胸胃气机"
+    }
+   ]
+  },
+  {
+   "id": "rhinitis",
+   "name": "鼻塞/鼻炎",
+   "category": "肺系·五官",
+   "summary": "局部通窍加远端解表，风寒型可温灸",
+   "symptoms": "鼻塞流涕、打喷嚏、嗅觉减退、头额胀",
+   "massage_guide": "迎香点按并沿鼻唇沟搓擦2分钟→印堂推擦1分钟→合谷、外关各3分钟→风池轻揉",
+   "moxa_guide": "肺气虚寒型可温和灸肺俞、大椎、风门各10分钟；风热黄涕者禁灸",
+   "caution": "面部禁直接灸；长期鼻塞、鼻出血或伴发热须耳鼻喉科就诊",
+   "suitable_moxa": 1,
+   "points": [
+    {
+     "id": "yingxiang",
+     "reason": "通鼻窍第一局部穴"
+    },
+    {
+     "id": "yintang",
+     "reason": "缓解鼻塞与前额胀"
+    },
+    {
+     "id": "hegu",
+     "reason": "面口合谷收，疏风解表"
+    },
+    {
+     "id": "fengchi",
+     "reason": "祛风通窍，配迎香"
+    },
+    {
+     "id": "feishu",
+     "reason": "肺开窍于鼻，温肺益气"
+    }
+   ]
+  },
+  {
+   "id": "fatigue",
+   "name": "气虚乏力",
+   "category": "虚劳·保健",
+   "summary": "以防病保健灸与健脾益气穴为主，循序渐进",
+   "symptoms": "神疲乏力、气短懒言、易感冒、纳差、畏寒",
+   "massage_guide": "足三里按揉5分钟→气海掌根轻揉3分钟→合谷、三阴交各2分钟；晨起或午后操作，配合规律作息",
+   "moxa_guide": "保健灸：足三里、关元、气海各10-15分钟，每周2-3次，\"若要安，三里常不干\"",
+   "caution": "实热证、阴虚发热、发热期间禁灸；乏力伴明显消瘦或持续加重须就医；孕妇腹部禁灸",
+   "suitable_moxa": 1,
+   "points": [
+    {
+     "id": "zusanli",
+     "reason": "扶正培元第一保健穴"
+    },
+    {
+     "id": "qihai",
+     "reason": "补气要穴"
+    },
+    {
+     "id": "guanyuan",
+     "reason": "培元固本（孕妇禁灸）"
+    },
+    {
+     "id": "hegu",
+     "reason": "调气血、固表"
+    },
+    {
+     "id": "pishu",
+     "reason": "脾之背俞，改善纳差"
+    }
+   ]
+  },
+  {
+   "id": "pharyngitis",
+   "name": "咽干咽痛",
+   "category": "肺系·咽喉",
+   "summary": "实热宜清、阴虚宜润，面部与咽喉附近禁灸",
+   "symptoms": "咽干、咽痛、异物感、干咳、声音嘶哑",
+   "massage_guide": "少商、商阳轻掐1分钟→合谷按揉3分钟→照海、太溪各3分钟（滋阴利咽）；多饮温水、少辛辣",
+   "moxa_guide": "咽喉周围禁自行施灸；虚寒型咽干可由医师辨证温和灸太溪",
+   "caution": "禁自行点刺放血（少商点刺须医师）；高热、吞咽呼吸困难、持续声音嘶哑须就医",
+   "suitable_moxa": 0,
+   "points": [
+    {
+     "id": "zhaohai",
+     "reason": "通阴跷、滋阴利咽"
+    },
+    {
+     "id": "taixi",
+     "reason": "补肾阴，虚火上炎型咽干"
+    },
+    {
+     "id": "hegu",
+     "reason": "清头面热、利咽喉"
+    },
+    {
+     "id": "shaoshang",
+     "reason": "肺经井穴，咽痛效穴（点刺须医师）"
+    },
+    {
+     "id": "lieque",
+     "reason": "宣肺利咽，外感咽痛"
+    }
+   ]
+  },
+  {
+   "id": "edema",
+   "name": "水肿/湿重",
+   "category": "脾胃·水液",
+   "summary": "健脾利湿为主，下肢肿与晨起头重常见",
+   "symptoms": "下肢浮肿、头重身困、小便不利、腹胀纳差",
+   "massage_guide": "阴陵泉按揉3-5分钟（利水要穴）→三阴交、足三里各3分钟→顺时针揉腹；控盐、适度活动",
+   "moxa_guide": "脾肾阳虚型可温和灸阴陵泉、关元、脾俞各10分钟，需医师辨证",
+   "caution": "心/肾/肝疾病所致水肿须针对病因就医；孕妇腹部禁灸、三阴交禁用",
+   "suitable_moxa": 1,
+   "points": [
+    {
+     "id": "yinlingquan",
+     "reason": "健脾利湿第一要穴"
+    },
+    {
+     "id": "sanyinjiao",
+     "reason": "健脾利湿、调水道（孕妇禁用）"
+    },
+    {
+     "id": "zusanli",
+     "reason": "运化水湿、扶正"
+    },
+    {
+     "id": "pishu",
+     "reason": "脾之背俞，温运中焦"
+    },
+    {
+     "id": "fenglong",
+     "reason": "化痰湿，头重身困配穴"
+    }
+   ]
+  }
+ ]
+}
