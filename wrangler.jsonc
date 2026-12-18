@@ -1,34 +1,43 @@
 {
-  "$schema": "./node_modules/wrangler/config-schema.json",
-  // Worker 名称 = *.workers.dev 的子域名前缀；Workers Builds 要求与控制台 Worker 名一致
-  "name": "tcm-acupoints",
-  "main": "src/worker/index.ts",
-  "compatibility_date": "2026-04-07",
-  "compatibility_flags": ["nodejs_compat"],
-
-  // 前端静态资源：由 Cloudflare 边缘直接返回，不消耗 Worker 请求额度
-  "assets": {
-    "directory": "./public",
-    "binding": "ASSETS",
-    "not_found_handling": "single-page-application"
-  },
-
-  // 双入口共存：workers.dev 免费域名（备份/海外）+ 国内自有域名子域（国内主入口）
-  // 二者指向同一个 Worker、同一份 D1 数据。routes 出现时必须显式声明 workers_dev，
-  // 否则下次部署会被推断为 false，静默关掉 workers.dev 入口。
-  "workers_dev": true,
-  "routes": [
-    { "pattern": "tcm.yiweizhihai.fun", "custom_domain": true }
-  ],
-
-  // 穴位/经络/病症/收藏数据。database_id 必须先执行 npm run d1:create 后替换（见部署操作文档）
-  "d1_databases": [
-    {
-      "binding": "DB",
-      "database_name": "tcm-db",
-      "database_id": "00000000-0000-0000-0000-000000000000"
-    }
-  ],
-
-  "observability": { "enabled": true }
+	"$schema": "./node_modules/wrangler/config-schema.json",
+	// Worker 名称 = *.workers.dev 的子域名前缀；Workers Builds 要求与控制台 Worker 名一致
+	"name": "tcm-acupoints",
+	"main": "src/worker/index.ts",
+	"compatibility_date": "2026-04-07",
+	"compatibility_flags": [
+		"nodejs_compat"
+	],
+	// 前端静态资源：由 Cloudflare 边缘直接返回，不消耗 Worker 请求额度
+	"assets": {
+		"directory": "./public",
+		"binding": "ASSETS",
+		"not_found_handling": "single-page-application"
+	},
+	// 双入口共存：workers.dev 免费域名（备份/海外）+ 国内自有域名子域（国内主入口）
+	// 二者指向同一个 Worker、同一份 D1 数据。routes 出现时必须显式声明 workers_dev，
+	// 否则下次部署会被推断为 false，静默关掉 workers.dev 入口。
+	"workers_dev": true,
+	"routes": [
+		{
+			"pattern": "tcm.yiweizhihai.fun",
+			"custom_domain": true
+		}
+	],
+	// 穴位/经络/病症/收藏数据。database_id 必须先执行 npm run d1:create 后替换（见部署操作文档）
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "tcm-db",
+			"database_id": "ac6cb16c-1557-426d-a23c-443878460141"
+		},
+		{
+			"binding": "tcm_db",
+			"database_name": "tcm-db",
+			"database_id": "ac6cb16c-1557-426d-a23c-443878460141",
+			"remote": true
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
 }
