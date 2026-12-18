@@ -22,7 +22,7 @@
 | 托管 | Cloudflare Workers Static Assets（边缘直返，不消耗 Worker 请求额度） |
 | 后端 | 单 Worker `fetch()` 提供 `/api/*` JSON，5 分钟实例级缓存 |
 | 数据库 | Cloudflare D1（SQLite），migrations 建表 + seed 灌数据 |
-| 部署 | GitHub → Workers Builds（推荐）或 GitHub Actions |
+| 部署 | Workers Builds（Git 集成），push 到 main 自动上线，无需配置 GitHub secret |
 | 域名 | `tcm-acupoints.<子域>.workers.dev` + `tcm.yiweizhihai.fun` 双入口 |
 
 架构取舍、数据模型、免费额度核算、被否方案见 [架构设计与选型.md](./架构设计与选型.md)。
@@ -57,7 +57,6 @@ src/shared/       唯一数据源 data.json（改内容从这里改）
 scripts/          build / seed 生成 / 单测 / e2e 模拟
 migrations/       D1 建表与数据种子
 public/           构建产物（Workers Static Assets 目录，随仓库提交）
-.github/workflows/ 备选 GitHub Actions 部署
 ```
 
 ## 声明
