@@ -39,6 +39,10 @@
       <!-- 人体图 -->
       <section class="tab" id="tab-body">
         <div class="body-head">
+          <div class="seg" id="mode-switch">
+            <button data-mode="3d" class="active">3D</button>
+            <button data-mode="2d">2D</button>
+          </div>
           <div class="seg" id="view-switch">
             <button data-view="front" class="active">正面</button>
             <button data-view="back">背面</button>
@@ -49,7 +53,7 @@
           <span class="point-count" id="point-count"></span>
         </div>
         <div id="body-wrap"><div id="body-inner"></div></div>
-        <p class="hint" id="body-hint">点按穴位圆点，查看定位、主治与按摩 / 艾灸方案</p>
+        <p class="hint" id="body-hint">3D 模式下拖动可旋转人体、双指/滚轮缩放；点按穴位圆点查看详情 · 坐标为示意标注</p>
         <div id="search-results" hidden></div>
       </section>
 

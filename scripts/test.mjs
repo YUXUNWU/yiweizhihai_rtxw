@@ -17,6 +17,8 @@ const cIds = new Set(d.conditions.map((x) => x.id));
 eq(mIds.size, d.meridians.length, '经络 id 唯一');
 eq(aIds.size, d.acupoints.length, '穴位 id 唯一');
 eq(cIds.size, d.conditions.length, '病症 id 唯一');
+eq(new Set(d.acupoints.map((a) => a.code)).size, d.acupoints.length, '穴位国际编码唯一');
+eq(new Set(d.acupoints.map((a) => a.pinyin)).size, d.acupoints.length, '穴位拼音唯一');
 ok(d.meridians.length >= 14, '至少覆盖十四正经');
 ok(d.acupoints.length >= 60, '常用穴位不少于 60 个');
 ok(d.conditions.length >= 12, '常见病症不少于 12 组');
@@ -39,6 +41,9 @@ for (const a of d.acupoints) {
   for (const k of ['name', 'pinyin', 'code', 'location', 'indication', 'massage', 'moxa', 'caution']) {
     ok(typeof a[k] === 'string' && a[k].length > 0, `${a.name}.${k} 非空`);
   }
+  ok(/[\u4e00-\u9fa5]/.test(a.name), `${a.id} 的 name 含中文，不能只写拼音`);
+  ok(a.name !== a.pinyin, `${a.id} 的 name 不能与 pinyin 相同`);
+  ok(a.code !== 'EX' && /^[A-Z]{2}(-[A-Z]+\d+)?\d*$/.test(a.code), `${a.name} 的国际编码规范（${a.code}）`);
   ok(Array.isArray(a.tags), `${a.name}.tags 为数组`);
   ok(a.pregnancy_risk === 0 || a.pregnancy_risk === 1, `${a.name} 孕期风险为 0/1`);
   ok(a.common === 0 || a.common === 1, `${a.name} 常用标记为 0/1`);

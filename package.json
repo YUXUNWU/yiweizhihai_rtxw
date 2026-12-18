@@ -18,12 +18,14 @@
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20250101.0",
+    "@types/three": "^0.187.0",
     "esbuild": "^0.25.0",
     "typescript": "^5.9.0",
     "wrangler": "^4.34.0"
   },
   "dependencies": {
-    "qrcode-generator": "^1.4.4"
+    "qrcode-generator": "^1.4.4",
+    "three": "^0.187.0"
   },
   "engines": {
     "node": ">=20"

@@ -6,18 +6,19 @@
 
 ## 功能
 
-- **人体可视化**：正/背两面示意 SVG 人体图，77 个常用穴位按 15 条经络着色，可点按、缩放、按经络筛选
+- **人体可视化**：可旋转的 3D 人体示意模型（拖拽转向、滚轮/双指缩放，正/背面一键切换），另保留 2D SVG 示意视图；122 个穴位按 15 条经络着色，可点按、缩放、按经络筛选
 - **穴位详情**：定位、主治、按摩手法、艾灸方法、禁忌注意、孕妇风险标注、关联病症反查
 - **常见病疗法**：16 组常见不适（失眠、头痛、颈肩痛、风寒感冒、胃痛、痛经、膝痛…）的配穴方案、按摩/艾灸操作要点与就医提示
 - **学习工具**：名称/拼音/国际编码/主治搜索、穴位定位 4 选 1 测验、最好成绩记录、免登录收藏（本机 + 云端同步）
 - **两种进入方式**：链接直达 + 扫码直达，支持 `?p=穴位` / `?c=病症` 深链分享到具体知识点
-- **医疗合规边界**：免责声明由 D1 下发，8 个孕妇风险穴位显式标注，高风险操作统一提示须专业医师处理
+- **医疗合规边界**：免责声明由 D1 下发，16 个孕妇风险穴位显式标注，高风险操作统一提示须专业医师处理
+- **数据校验**：单测覆盖中文穴位名、国际编码格式与唯一性，避免「只写拼音」类问题回归
 
 ## 技术栈
 
 | 层 | 选型 |
 |---|---|
-| 前端 | 原生 TypeScript + SVG + esbuild，产物约 39KB；二维码用 `qrcode-generator` 纯本地生成 |
+| 前端 | 原生 TypeScript + Three.js 3D + SVG 兜底 + esbuild；二维码用 `qrcode-generator` 纯本地生成 |
 | 托管 | Cloudflare Workers Static Assets（边缘直返，不消耗 Worker 请求额度） |
 | 后端 | 单 Worker `fetch()` 提供 `/api/*` JSON，5 分钟实例级缓存 |
 | 数据库 | Cloudflare D1（SQLite），migrations 建表 + seed 灌数据 |
@@ -30,7 +31,7 @@
 
 ```bash
 npm install
-npm test              # 数据源 1694 项断言 + Worker API 63 项断言
+npm test              # 数据源 2782 项断言 + Worker API 63 项断言
 npm run check         # tsc --noEmit
 npm run build         # 产物 public/
 npm run d1:local      # 本地 D1 建表 + 灌数据
@@ -50,7 +51,7 @@ npm run d1:create     # 复制输出的 database_id
 ## 目录
 
 ```
-src/frontend/     前端 TS / SVG 人体图 / 样式 / 二维码
+src/frontend/     前端 TS / 3D 人体图 / 2D SVG 兜底 / 样式 / 二维码
 src/worker/       Worker API 入口
 src/shared/       唯一数据源 data.json（改内容从这里改）
 scripts/          build / seed 生成 / 单测 / e2e 模拟

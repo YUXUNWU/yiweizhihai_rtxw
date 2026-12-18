@@ -45,7 +45,7 @@ button.mini { padding: 5px 10px; font-size: 13px; border-radius: 8px; }
 main { padding-top: 10px; }
 .tab { animation: fade .2s ease; }
 @keyframes fade { from { opacity: .4 } to { opacity: 1 } }
-.body-head { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+.body-head { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 8px; margin-bottom: 8px; }
 .seg { display: flex; border: 1px solid var(--line); border-radius: 9px; overflow: hidden; background: var(--card); }
 .seg button { border: none; border-radius: 0; font-size: 13px; padding: 6px 13px; }
 .seg button.active { background: var(--red); color: #fff; }
@@ -53,8 +53,11 @@ main { padding-top: 10px; }
 .zoom span { font-size: 11px; color: var(--ink-2); width: 40px; text-align: center; }
 .point-count { margin-left: auto; font-size: 11px; color: var(--ink-2); }
 
-#body-wrap { background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; box-shadow: var(--shadow); touch-action: pan-y; }
+#body-wrap { background: radial-gradient(ellipse at 50% 38%, #fffaf0 0%, #f4ead8 62%, #eadcc6 100%); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; box-shadow: var(--shadow); touch-action: pan-y; }
 #body-inner { transform-origin: center top; transition: transform .18s ease; }
+#body-inner.is-3d { transition: none; }
+.body-canvas { display: block; width: 100%; height: auto; cursor: grab; }
+.body-canvas:active { cursor: grabbing; }
 #body-svg { display: block; width: 100%; height: auto; max-height: 66vh; }
 .body-fill { fill: url(#skin); stroke: #b9a486; stroke-width: 1.1; }
 .body-line { fill: none; stroke: #c9b593; stroke-width: .9; }

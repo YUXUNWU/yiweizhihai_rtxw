@@ -1,6 +1,7 @@
 import qrcode from 'qrcode-generator';
 import { api } from './net';
 import { bodySvg, renderPoints } from './body';
+import { createBody3D, type Body3D } from './body3d';
 import type { Bootstrap, Acupoint, Condition, QuizQuestion } from './types';
 
 const $ = <T extends HTMLElement = HTMLElement>(id: string): T => document.getElementById(id) as T;
@@ -8,6 +9,8 @@ const esc = (s: string) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;',
 
 let data: Bootstrap;
 let view: 'front' | 'back' = 'front';
+let mode: '3d' | '2d' = '3d';
+let body3d: Body3D | null = null;
 let filterMeridian = '';
 let highlight: string[] = [];
 let zoom = 1;
@@ -70,17 +73,48 @@ async function copyLink(): Promise<void> {
 
 // ---------- 人体图 ----------
 function renderBody(): void {
-  $('body-inner').innerHTML = bodySvg(view);
-  const n = renderPoints(data.acupoints, view, {
+  const inner = $('body-inner');
+  const opts = {
     meridians: data.meridians,
     filterMeridian,
     highlight,
     favorites: [...favorites],
-    onSelect: (id) => void openAcupoint(id),
-  });
+    onSelect: (id: string) => void openAcupoint(id),
+  };
+  let n = 0;
+
+  if (mode === '3d') {
+    if (!body3d) {
+      inner.innerHTML = '';
+      body3d = createBody3D(inner);
+      if (body3d) body3d.setView(view);
+    }
+    if (body3d) {
+      n = body3d.update(data.acupoints, view, opts);
+      body3d.setZoom(zoom);
+      inner.classList.add('is-3d');
+      inner.style.transform = 'none';
+    } else {
+      mode = '2d';
+    }
+  }
+  if (mode === '2d') {
+    if (body3d) { body3d.dispose(); body3d = null; }
+    inner.classList.remove('is-3d');
+    inner.innerHTML = bodySvg(view);
+    n = renderPoints(data.acupoints, view, opts);
+    inner.style.transform = `scale(${zoom})`;
+  }
+
+  $('mode-switch').querySelectorAll<HTMLButtonElement>('button').forEach((b) => b.classList.toggle('active', b.dataset.mode === mode));
   $('point-count').textContent = `${n} 个标注点`;
-  $('body-inner').style.transform = `scale(${zoom})`;
   $('zoom-label').textContent = `${Math.round(zoom * 100)}%`;
+}
+
+function setMode(m: '3d' | '2d'): void {
+  if (mode === m) return;
+  mode = m;
+  renderBody();
 }
 
 function renderChips(): void {
@@ -100,7 +134,8 @@ function renderChips(): void {
 function setView(v: 'front' | 'back'): void {
   view = v;
   $('view-switch').querySelectorAll<HTMLButtonElement>('button').forEach((b) => b.classList.toggle('active', b.dataset.view === v));
-  renderBody();
+  if (mode === '3d' && body3d) body3d.setView(v);
+  else renderBody();
 }
 
 // ---------- 详情抽屉 ----------
@@ -313,7 +348,7 @@ async function main(): Promise<void> {
     return;
   }
   const c = data.counts;
-  $('statbar').textContent = `${c.meridians} 条经络 · ${c.acupoints} 个常用穴位 · ${c.conditions} 组常见病症疗法 · 免登录免费`;
+  $('statbar').textContent = `${c.meridians} 条经络 · ${c.acupoints} 个穴位 · ${c.conditions} 组常见病症疗法 · 免登录免费`;
   $('disclaimer-text').textContent = data.meta.disclaimer + '\n\n' + data.meta.source_note;
 
   try { favorites = new Set(JSON.parse(localStorage.getItem('tcm_fav') ?? '[]')); } catch { /* ignore */ }
@@ -327,6 +362,9 @@ async function main(): Promise<void> {
   void api.progress(cid).then((p) => { $('quiz-meta').textContent = `最好成绩：${p.progress.quiz_best} 分 · 共 5 题`; }).catch(() => {});
 
   // 事件绑定
+  $('mode-switch').querySelectorAll<HTMLButtonElement>('button').forEach((b) => {
+    b.onclick = () => setMode(b.dataset.mode as '3d' | '2d');
+  });
   $('view-switch').querySelectorAll<HTMLButtonElement>('button').forEach((b) => {
     b.onclick = () => setView(b.dataset.view as 'front' | 'back');
   });
