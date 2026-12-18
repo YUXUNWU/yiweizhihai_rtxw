@@ -53,7 +53,7 @@ main { padding-top: 10px; }
 .zoom span { font-size: 11px; color: var(--ink-2); width: 40px; text-align: center; }
 .point-count { margin-left: auto; font-size: 11px; color: var(--ink-2); }
 
-#body-wrap { background: radial-gradient(ellipse at 50% 38%, #fffaf0 0%, #f4ead8 62%, #eadcc6 100%); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; box-shadow: var(--shadow); touch-action: pan-y; }
+#body-wrap { background: radial-gradient(ellipse at 50% 34%, #ffffff 0%, #f0f7f6 58%, #dfeae8 100%); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; box-shadow: var(--shadow); touch-action: pan-y; }
 #body-inner { transform-origin: center top; transition: transform .18s ease; }
 #body-inner.is-3d { transition: none; }
 .body-canvas { display: block; width: 100%; height: auto; cursor: grab; }
